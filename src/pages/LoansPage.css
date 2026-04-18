@@ -1,0 +1,141 @@
+.loans-hero {
+  position: relative;
+  padding: 160px 0 100px;
+  overflow: hidden;
+  background: var(--gradient-hero);
+  color: white;
+  text-align: center;
+}
+
+.loans-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.loans-hero__subtitle {
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: var(--space-lg);
+}
+
+/* Benefits */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+
+.benefit-card {
+  text-align: center;
+  padding: var(--space-2xl);
+}
+
+.benefit-card__icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+/* Steps */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+  position: relative;
+}
+
+.step-card {
+  text-align: center;
+  position: relative;
+}
+
+.step-card__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-pulse);
+  color: white;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  margin-bottom: var(--space-lg);
+}
+
+.step-card__arrow {
+  position: absolute;
+  right: -24px;
+  top: 24px;
+  font-size: 1.5rem;
+  color: var(--outline-variant);
+}
+
+/* Partners */
+.partners-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-lg);
+}
+
+.partner-card {
+  padding: var(--space-lg) var(--space-2xl);
+  min-width: 160px;
+  text-align: center;
+}
+
+.partner-card__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--on-surface-variant);
+}
+
+/* Form Layout */
+.loans-form-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.loans-form-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+
+.loans-form-feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.loans-form {
+  box-shadow: var(--shadow-float);
+}
+
+@media (max-width: 1024px) {
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  .step-card__arrow { display: none; }
+}
+
+@media (max-width: 768px) {
+  .loans-hero {
+    padding: 140px 0 80px;
+  }
+
+  .loans-form-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-grid { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: 1fr; }
+}

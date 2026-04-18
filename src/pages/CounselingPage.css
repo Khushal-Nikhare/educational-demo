@@ -1,0 +1,202 @@
+.counseling-hero {
+  position: relative;
+  padding: 160px 0 100px;
+  overflow: hidden;
+  background: var(--gradient-hero);
+  color: white;
+  text-align: center;
+}
+
+.counseling-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.counseling-benefits .benefits-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Booking Layout */
+.counseling-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.counseling-info {
+  padding: var(--space-2xl);
+}
+
+.counseling-features {
+  list-style: none;
+  margin: var(--space-xl) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.counseling-feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: 1rem;
+}
+
+.counseling-feature__check {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--success-light);
+  color: var(--success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.counseling-price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  padding-top: var(--space-lg);
+}
+
+.counseling-price__amount {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.counseling-price__label {
+  color: var(--on-surface-variant);
+  font-size: 1rem;
+}
+
+.counseling-form {
+  box-shadow: var(--shadow-float);
+}
+
+/* FAQ */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.faq-item {
+  background: var(--surface-container-lowest);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow-ambient);
+}
+
+.faq-item__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.faq-item__toggle {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background: var(--surface-container-high);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  color: var(--on-surface-variant);
+}
+
+.faq-item--open .faq-item__toggle {
+  background: var(--primary);
+  color: white;
+}
+
+.faq-item__answer {
+  margin-top: var(--space-md);
+  color: var(--on-surface-variant);
+  line-height: 1.7;
+}
+
+/* Payment Modal */
+.payment-details {
+  margin-bottom: var(--space-xl);
+}
+
+.payment-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-md) 0;
+  color: var(--on-surface-variant);
+}
+
+.payment-row--total {
+  padding-top: var(--space-lg);
+  margin-top: var(--space-md);
+  border-top: 2px solid var(--surface-container-high);
+}
+
+.payment-methods {
+  margin-bottom: var(--space-xl);
+}
+
+.payment-method-options {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface-container);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.payment-method:has(input:checked) {
+  background: var(--primary-fixed);
+  color: var(--primary);
+}
+
+.payment-method input {
+  accent-color: var(--primary);
+}
+
+@media (max-width: 1024px) {
+  .counseling-benefits .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .counseling-hero {
+    padding: 140px 0 80px;
+  }
+
+  .counseling-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-method-options {
+    flex-direction: column;
+  }
+}

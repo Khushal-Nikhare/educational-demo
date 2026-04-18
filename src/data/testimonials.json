@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "college": "IIT Delhi",
+    "avatar": "PS",
+    "text": "EduConnect made my college search effortless. I found my dream college and got a scholarship through their loan assistance program!",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Rahul Verma",
+    "college": "BITS Pilani",
+    "avatar": "RV",
+    "text": "The counseling service was a game-changer. Expert guidance helped me choose the right stream and I cracked BITSAT with confidence.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Ananya Patel",
+    "college": "NIT Trichy",
+    "avatar": "AP",
+    "text": "From finding colleges to securing a loan — EduConnect was with me at every step. Highly recommended for all aspirants!",
+    "rating": 4
+  },
+  {
+    "id": 4,
+    "name": "Vikash Kumar",
+    "college": "Delhi University",
+    "avatar": "VK",
+    "text": "I got placed through the Jobs section right after graduation. The platform is a one-stop solution for students.",
+    "rating": 5
+  }
+]

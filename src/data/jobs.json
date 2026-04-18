@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Store Associate",
+    "company": "Domino's Pizza",
+    "location": "Mumbai, Maharashtra",
+    "salary": "₹15,000 - ₹22,000/mo",
+    "type": "Full-time",
+    "experience": "Fresher",
+    "posted": "2 days ago",
+    "description": "Join our team as a store associate. Handle customer orders, maintain store hygiene, and assist in daily operations.",
+    "icon": "🍕"
+  },
+  {
+    "id": 2,
+    "title": "Sales Executive",
+    "company": "Vishal Mega Mart",
+    "location": "Delhi NCR",
+    "salary": "₹18,000 - ₹28,000/mo",
+    "type": "Full-time",
+    "experience": "0-2 Years",
+    "posted": "1 day ago",
+    "description": "Looking for enthusiastic sales executives to manage product displays and assist customers with purchases.",
+    "icon": "🛒"
+  },
+  {
+    "id": 3,
+    "title": "Delivery Executive",
+    "company": "Swiggy",
+    "location": "Bangalore, Karnataka",
+    "salary": "₹20,000 - ₹35,000/mo",
+    "type": "Full-time",
+    "experience": "Fresher",
+    "posted": "3 hours ago",
+    "description": "Deliver food orders to customers within your zone. Flexible working hours with incentive-based earnings.",
+    "icon": "🚲"
+  },
+  {
+    "id": 4,
+    "title": "Marketing Intern",
+    "company": "Zomato",
+    "location": "Gurugram, Haryana",
+    "salary": "₹12,000 - ₹18,000/mo",
+    "type": "Internship",
+    "experience": "Fresher",
+    "posted": "5 days ago",
+    "description": "Assist the marketing team with social media campaigns, content creation, and market research activities.",
+    "icon": "📱"
+  },
+  {
+    "id": 5,
+    "title": "Customer Support Executive",
+    "company": "Flipkart",
+    "location": "Hyderabad, Telangana",
+    "salary": "₹22,000 - ₹30,000/mo",
+    "type": "Full-time",
+    "experience": "0-1 Year",
+    "posted": "1 week ago",
+    "description": "Handle customer queries via chat and phone. Resolve complaints and ensure customer satisfaction.",
+    "icon": "🎧"
+  },
+  {
+    "id": 6,
+    "title": "Cashier",
+    "company": "Big Bazaar",
+    "location": "Pune, Maharashtra",
+    "salary": "₹14,000 - ₹20,000/mo",
+    "type": "Part-time",
+    "experience": "Fresher",
+    "posted": "4 days ago",
+    "description": "Manage billing counter, handle cash transactions, and provide excellent customer service at the retail store.",
+    "icon": "💰"
+  },
+  {
+    "id": 7,
+    "title": "Content Writer",
+    "company": "Byju's",
+    "location": "Remote",
+    "salary": "₹25,000 - ₹40,000/mo",
+    "type": "Full-time",
+    "experience": "1-3 Years",
+    "posted": "2 days ago",
+    "description": "Create engaging educational content for K-12 students. Strong command over English and subject expertise required.",
+    "icon": "✍️"
+  },
+  {
+    "id": 8,
+    "title": "Warehouse Associate",
+    "company": "Amazon",
+    "location": "Chennai, Tamil Nadu",
+    "salary": "₹16,000 - ₹24,000/mo",
+    "type": "Full-time",
+    "experience": "Fresher",
+    "posted": "6 hours ago",
+    "description": "Sort, pack, and ship orders from our fulfillment center. Physical fitness and attention to detail required.",
+    "icon": "📦"
+  },
+  {
+    "id": 9,
+    "title": "Data Entry Operator",
+    "company": "TCS iON",
+    "location": "Kolkata, West Bengal",
+    "salary": "₹15,000 - ₹22,000/mo",
+    "type": "Part-time",
+    "experience": "Fresher",
+    "posted": "3 days ago",
+    "description": "Enter and verify data in company databases. Basic computer skills and typing speed of 40+ WPM required.",
+    "icon": "⌨️"
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "name": "IIT Delhi",
+    "location": "New Delhi, Delhi",
+    "fees": "2,50,000",
+    "feesNum": 250000,
+    "rating": 4.9,
+    "courses": 42,
+    "established": 1961,
+    "type": "Government",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=400&h=250&fit=crop",
+    "description": "Indian Institute of Technology Delhi is one of the premier engineering institutions in India, known for its cutting-edge research and world-class faculty.",
+    "highlights": {
+      "students": "10,000+",
+      "faculty": "550+",
+      "placementRate": "98%",
+      "ranking": "#1"
+    },
+    "coursesDetail": [
+      { "name": "B.Tech Computer Science", "duration": "4 Years", "fee": "2,50,000/yr", "eligibility": "JEE Advanced" },
+      { "name": "B.Tech Electrical Engineering", "duration": "4 Years", "fee": "2,50,000/yr", "eligibility": "JEE Advanced" },
+      { "name": "M.Tech AI & ML", "duration": "2 Years", "fee": "1,50,000/yr", "eligibility": "GATE" },
+      { "name": "MBA", "duration": "2 Years", "fee": "3,00,000/yr", "eligibility": "CAT" },
+      { "name": "Ph.D. Research", "duration": "3-5 Years", "fee": "Fellowship", "eligibility": "NET/GATE" }
+    ],
+    "admissionSteps": [
+      "Register for JEE Main & Advanced",
+      "Appear for entrance examination",
+      "Participate in JoSAA counseling",
+      "Document verification & seat allotment",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹20.4 LPA",
+      "highestPackage": "₹1.8 CPA",
+      "topRecruiters": ["Google", "Microsoft", "Amazon", "Goldman Sachs", "Adobe"]
+    }
+  },
+  {
+    "id": 2,
+    "name": "BITS Pilani",
+    "location": "Pilani, Rajasthan",
+    "fees": "4,80,000",
+    "feesNum": 480000,
+    "rating": 4.7,
+    "courses": 35,
+    "established": 1964,
+    "type": "Private",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=400&h=250&fit=crop",
+    "description": "BITS Pilani is a premier private engineering and science university consistently ranked among the top institutions in India.",
+    "highlights": {
+      "students": "15,000+",
+      "faculty": "600+",
+      "placementRate": "95%",
+      "ranking": "#5"
+    },
+    "coursesDetail": [
+      { "name": "B.E. Computer Science", "duration": "4 Years", "fee": "4,80,000/yr", "eligibility": "BITSAT" },
+      { "name": "B.E. Electronics", "duration": "4 Years", "fee": "4,80,000/yr", "eligibility": "BITSAT" },
+      { "name": "M.Sc. Physics", "duration": "4 Years", "fee": "4,20,000/yr", "eligibility": "BITSAT" },
+      { "name": "B.Pharm", "duration": "4 Years", "fee": "3,80,000/yr", "eligibility": "BITSAT" }
+    ],
+    "admissionSteps": [
+      "Register for BITSAT examination",
+      "Appear for the online test",
+      "Apply through BITS admission portal",
+      "Iteration-based seat allotment",
+      "Fee payment & reporting"
+    ],
+    "placements": {
+      "avgPackage": "₹18.6 LPA",
+      "highestPackage": "₹1.2 CPA",
+      "topRecruiters": ["Google", "Samsung", "Uber", "Qualcomm", "Oracle"]
+    }
+  },
+  {
+    "id": 3,
+    "name": "NIT Trichy",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "fees": "1,80,000",
+    "feesNum": 180000,
+    "rating": 4.6,
+    "courses": 38,
+    "established": 1964,
+    "type": "Government",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&h=250&fit=crop",
+    "description": "NIT Tiruchirappalli is the top-ranked NIT in India, known for excellent academic programs and vibrant campus life.",
+    "highlights": {
+      "students": "7,500+",
+      "faculty": "400+",
+      "placementRate": "96%",
+      "ranking": "#8"
+    },
+    "coursesDetail": [
+      { "name": "B.Tech Computer Science", "duration": "4 Years", "fee": "1,80,000/yr", "eligibility": "JEE Main" },
+      { "name": "B.Tech Mechanical", "duration": "4 Years", "fee": "1,80,000/yr", "eligibility": "JEE Main" },
+      { "name": "B.Tech Civil Engineering", "duration": "4 Years", "fee": "1,80,000/yr", "eligibility": "JEE Main" },
+      { "name": "M.Tech VLSI Design", "duration": "2 Years", "fee": "1,20,000/yr", "eligibility": "GATE" }
+    ],
+    "admissionSteps": [
+      "Register for JEE Main",
+      "Appear for examination",
+      "Participate in JoSAA counseling",
+      "Document verification",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹14.8 LPA",
+      "highestPackage": "₹58 LPA",
+      "topRecruiters": ["TCS", "Infosys", "Microsoft", "Amazon", "Cisco"]
+    }
+  },
+  {
+    "id": 4,
+    "name": "IIM Ahmedabad",
+    "location": "Ahmedabad, Gujarat",
+    "fees": "12,00,000",
+    "feesNum": 1200000,
+    "rating": 4.9,
+    "courses": 15,
+    "established": 1961,
+    "type": "Government",
+    "stream": "Management",
+    "image": "https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?w=400&h=250&fit=crop",
+    "description": "IIM Ahmedabad is India's premier management institute, consistently ranked #1 for MBA programs with outstanding global placements.",
+    "highlights": {
+      "students": "1,200+",
+      "faculty": "120+",
+      "placementRate": "100%",
+      "ranking": "#1 MBA"
+    },
+    "coursesDetail": [
+      { "name": "PGP (MBA)", "duration": "2 Years", "fee": "12,00,000/yr", "eligibility": "CAT" },
+      { "name": "PGPX (Executive MBA)", "duration": "1 Year", "fee": "28,00,000", "eligibility": "GMAT + Experience" },
+      { "name": "Ph.D. in Management", "duration": "4 Years", "fee": "Fellowship", "eligibility": "CAT/GMAT" }
+    ],
+    "admissionSteps": [
+      "Register for CAT examination",
+      "Clear CAT cut-off",
+      "Written analysis & personal interview",
+      "Final merit list announcement",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹34.2 LPA",
+      "highestPackage": "₹1.2 CPA",
+      "topRecruiters": ["McKinsey", "BCG", "Bain", "Goldman Sachs", "JPMorgan"]
+    }
+  },
+  {
+    "id": 5,
+    "name": "VIT Vellore",
+    "location": "Vellore, Tamil Nadu",
+    "fees": "3,50,000",
+    "feesNum": 350000,
+    "rating": 4.3,
+    "courses": 55,
+    "established": 1984,
+    "type": "Private",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?w=400&h=250&fit=crop",
+    "description": "VIT University is a top private engineering institution offering diverse programs with international collaborations and excellent infrastructure.",
+    "highlights": {
+      "students": "30,000+",
+      "faculty": "2,000+",
+      "placementRate": "92%",
+      "ranking": "#12"
+    },
+    "coursesDetail": [
+      { "name": "B.Tech Computer Science", "duration": "4 Years", "fee": "3,50,000/yr", "eligibility": "VITEEE" },
+      { "name": "B.Tech Biotech", "duration": "4 Years", "fee": "3,20,000/yr", "eligibility": "VITEEE" },
+      { "name": "B.Tech Mechanical", "duration": "4 Years", "fee": "3,50,000/yr", "eligibility": "VITEEE" },
+      { "name": "M.Tech Data Science", "duration": "2 Years", "fee": "2,00,000/yr", "eligibility": "GATE/VITMEE" }
+    ],
+    "admissionSteps": [
+      "Register for VITEEE",
+      "Appear for entrance exam",
+      "Counseling and seat allotment",
+      "Document verification",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹8.5 LPA",
+      "highestPackage": "₹44 LPA",
+      "topRecruiters": ["Cognizant", "TCS", "Wipro", "Deloitte", "Capgemini"]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Delhi University",
+    "location": "New Delhi, Delhi",
+    "fees": "45,000",
+    "feesNum": 45000,
+    "rating": 4.5,
+    "courses": 80,
+    "established": 1922,
+    "type": "Government",
+    "stream": "Arts & Science",
+    "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=400&h=250&fit=crop",
+    "description": "University of Delhi is one of India's oldest and most prestigious universities offering a wide range of undergraduate and postgraduate programs.",
+    "highlights": {
+      "students": "1,32,000+",
+      "faculty": "5,000+",
+      "placementRate": "85%",
+      "ranking": "#4 University"
+    },
+    "coursesDetail": [
+      { "name": "B.A. (Hons) Economics", "duration": "3 Years", "fee": "45,000/yr", "eligibility": "CUET" },
+      { "name": "B.Sc. (Hons) Physics", "duration": "3 Years", "fee": "30,000/yr", "eligibility": "CUET" },
+      { "name": "B.Com (Hons)", "duration": "3 Years", "fee": "35,000/yr", "eligibility": "CUET" },
+      { "name": "M.A. English", "duration": "2 Years", "fee": "20,000/yr", "eligibility": "CUET PG" }
+    ],
+    "admissionSteps": [
+      "Register for CUET",
+      "Appear for examination",
+      "Merit-based seat allotment",
+      "Document verification at college",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹7.2 LPA",
+      "highestPackage": "₹28 LPA",
+      "topRecruiters": ["Deloitte", "EY", "KPMG", "Accenture", "HUL"]
+    }
+  },
+  {
+    "id": 7,
+    "name": "IIT Bombay",
+    "location": "Mumbai, Maharashtra",
+    "fees": "2,50,000",
+    "feesNum": 250000,
+    "rating": 4.9,
+    "courses": 48,
+    "established": 1958,
+    "type": "Government",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1592280771190-3e2e4d571952?w=400&h=250&fit=crop",
+    "description": "IIT Bombay is one of India's top technical institutes, known for its entrepreneurial ecosystem and global research partnerships.",
+    "highlights": {
+      "students": "12,000+",
+      "faculty": "650+",
+      "placementRate": "99%",
+      "ranking": "#2"
+    },
+    "coursesDetail": [
+      { "name": "B.Tech Computer Science", "duration": "4 Years", "fee": "2,50,000/yr", "eligibility": "JEE Advanced" },
+      { "name": "B.Tech Aerospace", "duration": "4 Years", "fee": "2,50,000/yr", "eligibility": "JEE Advanced" },
+      { "name": "M.Des Industrial Design", "duration": "2 Years", "fee": "2,00,000/yr", "eligibility": "CEED" },
+      { "name": "M.Tech CS", "duration": "2 Years", "fee": "1,50,000/yr", "eligibility": "GATE" }
+    ],
+    "admissionSteps": [
+      "Register for JEE Main & Advanced",
+      "Clear JEE Advanced cut-off",
+      "JoSAA counseling & seat allotment",
+      "Document verification",
+      "Fee payment & reporting"
+    ],
+    "placements": {
+      "avgPackage": "₹22.8 LPA",
+      "highestPackage": "₹2.1 CPA",
+      "topRecruiters": ["Google", "Apple", "Microsoft", "Tower Research", "DE Shaw"]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Manipal Institute of Technology",
+    "location": "Manipal, Karnataka",
+    "fees": "4,20,000",
+    "feesNum": 420000,
+    "rating": 4.4,
+    "courses": 40,
+    "established": 1957,
+    "type": "Private",
+    "stream": "Engineering",
+    "image": "https://images.unsplash.com/photo-1574958269340-fa927503f3dd?w=400&h=250&fit=crop",
+    "description": "MIT Manipal is a premier private engineering institution known for its beautiful campus, international collaborations, and industry-ready programs.",
+    "highlights": {
+      "students": "12,000+",
+      "faculty": "800+",
+      "placementRate": "94%",
+      "ranking": "#15"
+    },
+    "coursesDetail": [
+      { "name": "B.Tech Computer Science", "duration": "4 Years", "fee": "4,20,000/yr", "eligibility": "MET" },
+      { "name": "B.Tech IT", "duration": "4 Years", "fee": "4,20,000/yr", "eligibility": "MET" },
+      { "name": "B.Tech ECE", "duration": "4 Years", "fee": "4,20,000/yr", "eligibility": "MET" },
+      { "name": "M.Tech AI", "duration": "2 Years", "fee": "2,50,000/yr", "eligibility": "GATE/MET PG" }
+    ],
+    "admissionSteps": [
+      "Register for MET entrance exam",
+      "Appear for online examination",
+      "Counseling and seat allotment",
+      "Document verification at campus",
+      "Fee payment & enrollment"
+    ],
+    "placements": {
+      "avgPackage": "₹10.5 LPA",
+      "highestPackage": "₹42 LPA",
+      "topRecruiters": ["Cisco", "Samsung", "Morgan Stanley", "VMware", "Schlumberger"]
+    }
+  }
+]
